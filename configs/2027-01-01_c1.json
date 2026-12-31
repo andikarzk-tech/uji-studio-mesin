@@ -1,0 +1,80 @@
+{
+ "title": "Tampil Kece Tanpa Ribet dengan Kacamata Ini!",
+ "description": "Mau buat penampilanmu makin kece buat para pecinta fashion? Cek kranjang kuning sekarang!",
+ "hashtags": "#ujistudio #kacamatakalcer #fashionpria #fashionwanita #tampilkece #gayastreet #ootdindo #shorts",
+ "scenes": [
+  {
+   "setting": "street",
+   "expression": "confused",
+   "action": "shrug",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "Gaya Kurang!",
+   "caption": "Gaya kurang kece?",
+   "say": "Gaya kamu hari ini masih kurang menarik dan terasa biasa saja?"
+  },
+  {
+   "setting": "street",
+   "expression": "shock",
+   "action": "facepalm",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Bingung pilih gaya?",
+   "say": "Pasti bingung kan cara bikin penampilanmu makin kece di depan umum?"
+  },
+  {
+   "setting": "shop",
+   "expression": "happy",
+   "action": "talk",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "",
+   "caption": "Kenalin Kacamata Kalcer",
+   "say": "Tenang, ada Kacamata kalcer dari Uji studio yang siap bantu kamu!"
+  },
+  {
+   "setting": "shop",
+   "expression": "happy",
+   "action": "point",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "",
+   "caption": "Pasti makin kece",
+   "say": "Kacamata ini dibuat khusus buat para pecinta fashion supaya penampilanmu makin kece."
+  },
+  {
+   "setting": "shop",
+   "expression": "smug",
+   "action": "dance",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "hearts",
+   "prop": "none",
+   "sign": "",
+   "caption": "Harga seratus dua puluh ribu",
+   "say": "Harganya cuma seratus dua puluh ribu rupiah saja loh."
+  },
+  {
+   "setting": "shop",
+   "expression": "happy",
+   "action": "celebrate",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "",
+   "caption": "Cek kranjang kuning",
+   "say": "Tunggu apa lagi, yuk segera cek kranjang kuning!"
+  }
+ ],
+ "voice": "Puck"
+}
